@@ -41,6 +41,7 @@ describe('language packs', () => {
     const dynamic = [
       ...[1, 2, 3, 4, 5].map((n) => `weight.${n}`),
       ...[1, 2, 3, 4, 5].map((n) => `safety.${n}`),
+      ...['hosting', 'free', 'questions'].map((n) => `legal.${n}`),
       ...['score', 'results', 'setup'].map((n) => `tabs.${n}`),
       ...['auto', 'light', 'dark'].map((n) => `theme.${n}`),
       ...['short', 'ok', 'strong'].map((n) => `share.strength.${n}`),

@@ -121,8 +121,17 @@ export function App() {
     else history.pushState(state, '', url);
   }, []);
 
+  const viewRef = useRef(view);
+  viewRef.current = view;
   useEffect(() => {
     const onPop = (e: PopStateEvent) => {
+      // Typing "#privacy" adds a history entry with no state. The page opens over the current screen, so
+      // keep that screen, and note it on the new entry for when the page closes.
+      if (e.state === null && readFragment(location.hash).type === 'privacy') {
+        const shown = viewRef.current;
+        history.replaceState(shown.name === 'decision' ? { decisionId: shown.id } : {}, '');
+        return;
+      }
       const id = (e.state as { decisionId?: unknown } | null)?.decisionId;
       setView(typeof id === 'string' && decisionsRef.current.has(id) ? { name: 'decision', id } : { name: 'library' });
     };
@@ -172,7 +181,8 @@ export function App() {
   // saved until the user says so.
   const readHash = useCallback(async () => {
     const req = readFragment(location.hash);
-    if (req.type === 'none') return;
+    // "#privacy" is shown over the current screen by LegalFromLink.
+    if (req.type === 'none' || req.type === 'privacy') return;
     try {
       if (req.type === 'data') setView(await openIncoming(await decodeIncoming(req.payload), 'link'));
       else if (req.type === 'template') {

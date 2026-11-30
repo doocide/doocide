@@ -121,6 +121,7 @@ export type FragmentRequest =
   | { type: 'none' }
   | { type: 'data'; payload: string }
   | { type: 'template'; name: string }
+  | { type: 'privacy' }
   | { type: 'unknown' };
 
 const TEMPLATE_NAME = /^[a-z0-9-]{1,64}$/;
@@ -133,6 +134,8 @@ const TEMPLATE_NAME = /^[a-z0-9-]{1,64}$/;
 export function readFragment(hash: string): FragmentRequest {
   const h = hash.startsWith('#') ? hash.slice(1) : hash;
   if (!h) return { type: 'none' };
+  // The app's own privacy and terms page: fixed text, nothing taken from the link.
+  if (h === 'privacy') return { type: 'privacy' };
   const eq = h.indexOf('=');
   if (eq < 0) return { type: 'unknown' };
   const key = h.slice(0, eq);

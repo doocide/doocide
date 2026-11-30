@@ -132,6 +132,8 @@ It's time to doocide. 🙌
 
 [SECURITY.md](SECURITY.md) lists every guarantee, and what Doocide can't promise.
 
+The app's [privacy and terms](https://doocide.com/#privacy) page says the same in plain words, in English and Romanian.
+
 See [CLAUDE.md](CLAUDE.md) for the full list of rules the code never breaks.
 
 ## Browser support

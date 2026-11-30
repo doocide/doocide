@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './app/App';
+import { LegalFromLink } from './app/InfoDialogs';
 import { watchInstall } from './app/install';
 import { applyTheme, getPrefLang, getTheme } from './app/prefs';
 import { registerWorker } from './app/received';
@@ -29,6 +30,7 @@ async function start() {
       <ToastHost>
         <ConfirmHost>
           <App />
+          <LegalFromLink />
         </ConfirmHost>
       </ToastHost>
     </StrictMode>,
