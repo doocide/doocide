@@ -37,7 +37,7 @@ import { Dialog, Icon, Segmented, useToast } from './ui';
 const LONG_LINK = 4_000;
 
 /** Where people open Doocide, for the line that travels with a file. */
-const SITE = 'doocide.github.io';
+const SITE = 'doocide.com';
 
 type Kind = ShareKind | 'invite' | 'results';
 

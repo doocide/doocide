@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { t } from '../i18n';
 
-/** Source code. Releases are published to doocide/doocide.github.io, served at https://doocide.github.io */
+/** Source code. Releases are published to doocide/doocide.github.io, served at https://doocide.com (custom domain, set by public/CNAME) */
 export const REPO_URL = 'https://github.com/doocide/doocide';
 
 const PATHS: Record<string, string> = {

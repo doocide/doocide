@@ -40,11 +40,13 @@ v0.6.0 (2026-11-22): versioned decisions. A decision can name the earlier versio
 
 v0.5.9 (2026-10-25): sending decisions as files, and Doocide as an installable app. The share dialog's file button hands the `.doocide` file to the device's share sheet with a line on how to open it, where the browser allows it (Safari does; Chrome, Edge and Firefox refuse such files, so it's saved instead), and says how the other person opens it. Links over 4,000 characters (`LONG_LINK`, a guess: one chat app refused a 9,800-character link) show their length and put "Send as file" first, from the same envelope. Files dropped anywhere open like "Open a file" (several, on an organizer's decision, as ballots). Installed (`public/manifest.webmanifest`, icons from `tools/make-icons.mjs`), Doocide opens `.doocide` files with a double-click in Chrome and Edge on computers (`file_handlers`, read in `folder.ts`), and receives them from an Android share menu (`share_target`: `public/sw.js` catches the POST, keeps the file briefly, and the app takes it once through `received.ts`). Every file goes through `readFileText` (size cap) and opens as a read-only preview. The library offers "Install" where the browser does (`install.ts`). The footer shows the version beside About; `__VERSION__` comes from package.json, so a release bumps only package.json and package-lock.json.
 
+v0.6.1 (not yet released): the app's public address is https://doocide.com, a custom domain on `doocide/doocide.github.io` (`public/CNAME`); in-app text, the preview image tag, README links and the demo link use it. The schema `$id` keeps the old address, since existing files carry it. The new address is a new origin: what a browser stored under doocide.github.io doesn't show on doocide.com.
+
 Next: milestone 3 (AI copy-prompt and MCP, public sharing, room mode with QR codes, decision journal, ~35 languages). Plan it first.
 
 ## Stack and commands
 
-React 19 + TypeScript 7 + Vite 8, built into one HTML file (vite-plugin-singlefile). No UI or state libraries; plain CSS with tokens in `src/styles.css`, using StudentGrader's colors. Source in `doocide/doocide`; each published release is copied by `.github/workflows/pages.yml` into `doocide/doocide.github.io`, served at https://doocide.github.io (owner setup and release checklist: `sandbox/maintainer/publishing.md`, local and gitignored). Both repos stay public.
+React 19 + TypeScript 7 + Vite 8, built into one HTML file (vite-plugin-singlefile). No UI or state libraries; plain CSS with tokens in `src/styles.css`, using StudentGrader's colors. Source in `doocide/doocide`; each published release is copied by `.github/workflows/pages.yml` into `doocide/doocide.github.io`, served at https://doocide.com (a custom domain on that repo, set by `public/CNAME`; owner setup and release checklist: `sandbox/maintainer/publishing.md`, local and gitignored). Both repos stay public.
 
 - `npm run dev`: dev server (no security policy in dev; check it with the build).
 - `npm run build`: `dist/index.html` + `dist/locales/*.json` + `dist/templates/*.json`, the app manifest, icons and `sw.js` (from `public/`), plus `dist/doocide.html` (offline, every pack embedded, no manifest).
@@ -79,7 +81,7 @@ Breaking one of these is a bug, not a style issue. Each needs an automated test 
 - Never send anything to an AI automatically. AI use goes through copy-prompt or the user's own AI client. Private notes are left out unless the user ticks the box for that prompt.
 - Never share without a preview that lists exactly what's included.
 - Never trust an incoming link or file. See "Never: incoming links and files" below.
-- Never turn on GitHub Pages for any other repo in the `doocide` organization. Every Pages site there is served from `doocide.github.io`, the same address, so it would share Doocide's storage and could read users' decisions. See the owner checklist in `sandbox/maintainer/publishing.md`.
+- Never turn on GitHub Pages for any other repo in the `doocide` organization. Other repos' Pages sites would sit under the same `doocide.com` origin, so they would share Doocide's storage and could read users' decisions. See the owner checklist in `sandbox/maintainer/publishing.md`.
 - Never store a passphrase or private key in plain text. Never write our own crypto (use WebCrypto only), and never reuse an IV.
 
 ## Never: incoming links and files

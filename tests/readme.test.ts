@@ -16,7 +16,7 @@ const unescape = (text: string) => text.replace(/-([01])/g, (_m, d: string) => (
 
 describe('README', () => {
   it('links to the example exactly as stored in docs/assets/summer-trip.doocide', () => {
-    const links = [...readme.matchAll(/doocide\.github\.io\/#d=([A-Za-z0-9_-]+)/g)].map((m) => m[1]!);
+    const links = [...readme.matchAll(/doocide\.com\/#d=([A-Za-z0-9_-]+)/g)].map((m) => m[1]!);
     expect(links.length).toBeGreaterThan(0);
     // The README shows links the way the app makes them today: no underscores.
     for (const link of links) expect(link, 'run: node tools/demo-link.mjs --update-readme').toMatch(/^(?:[A-Za-z0-9]|-[01])+$/);
@@ -31,7 +31,7 @@ describe('README', () => {
   });
 
   it('links only to templates that exist', () => {
-    const names = [...readme.matchAll(/doocide\.github\.io\/#t=([a-z0-9-]+)/g)].map((m) => m[1]!);
+    const names = [...readme.matchAll(/doocide\.com\/#t=([a-z0-9-]+)/g)].map((m) => m[1]!);
     expect(names.length).toBeGreaterThan(0);
     for (const name of names) expect(existsSync(join(root, 'templates', `${name}.json`)), name).toBe(true);
   });

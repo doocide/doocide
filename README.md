@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://doocide.github.io"><img alt="Try it now" src="docs/assets/btn-try.svg" width="103"></a>
-  <a href="https://doocide.github.io/#d=pVVNa9tAEP0rw1x62RjZiZ1WUEoolAaaHhpDoSGHjXbsXSLtursjOyb40t-1TX9VfUlba2LJdx4aCLtK-09-1TmY2eeUTlXGEWY9wU-0GqswR0WFCcZZFEi2wByts4QClWSJ-0TOaFlS527qqyKNANlwS5vhdkycI2tWlggXB1AFrEyA0wA9Rg0LhzYyjfI5XMJGVKZfA3sx6MNaeCFxzGgRMzJwi304DsJYMlWQm30OBpbRTzJGix8KTZFJXjDkOssHorJ-0dDbJxluXN08uy7AcKrGfqFFgg5vjHGGjlYmJwQWaqmVQ8LWRJN-1IJ834mcFZP9S3TLGDeXwlMxjG-1SzmqOPqzsooqN662LI2FQj4YiyuRQIHkBnRLMhhFwG7RgRSGlxvMR8NLePAkH3F1L3AiC3a-089fCBe6g27c2BsyHAqd1U2-18bKaaPLyHQpOckYeJ88CaYKFdSW1JNh48dVW-1UWCQVsHP2lBX-12JNYKfchjBOZXTQfH2Bn2-1gXs6p7BCad2BTURf-1D-1tBO8-1kG8PRv6eO7Uejwkb0U23XUaaTF-0XBSy7bTLa1vN5UsU3zdSfBTE-0xl-178-0t0XgyxrhC-1BRrnQGOhotEV-0XWM0fF0jdcFrIgPRT0aGB0T2glnnPalcgAblzZyOhrDLHB1i7hvfpQ5AA3uZrsXr1LatEvGmDlRXcVY4p4Bd7YMACYWzBXlu7kconKeTizqXZU2Yvz2WtnQdEvzd0Sy3rhN8eHJREmF0jJCaOcEvT-0y-0A-0p78O1gj6pvB3scvhPsbnb2CNvB7ub-04DVJ-0Iuj-0O1wz09tyYTvZ6e3-14Fu22dshzyMfR2XD-0Z39wKtY-0rMf9tHcUrvpiv01cFMO0sQzNTKEiQ347HZUnElS34Tmi8zZyzH5Ts3wTyYMprMMWjpm9V40hpez2U72DZ5qMjJ5DgNbJg7JrWe4Q8kC92DL65W5fJ-1rd2vVn8B"><img alt="See an example" src="docs/assets/btn-example.svg" width="131"></a>
+  <a href="https://doocide.com"><img alt="Try it now" src="docs/assets/btn-try.svg" width="103"></a>
+  <a href="https://doocide.com/#d=pVVNa9tAEP0rw1x62RjZiZ1WUEoolAaaHhpDoSGHjXbsXSLtursjOyb40t-1TX9VfUlba2LJdx4aCLtK-09-1TmY2eeUTlXGEWY9wU-0GqswR0WFCcZZFEi2wByts4QClWSJ-0TOaFlS527qqyKNANlwS5vhdkycI2tWlggXB1AFrEyA0wA9Rg0LhzYyjfI5XMJGVKZfA3sx6MNaeCFxzGgRMzJwi304DsJYMlWQm30OBpbRTzJGix8KTZFJXjDkOssHorJ-0dDbJxluXN08uy7AcKrGfqFFgg5vjHGGjlYmJwQWaqmVQ8LWRJN-1IJ834mcFZP9S3TLGDeXwlMxjG-1SzmqOPqzsooqN662LI2FQj4YiyuRQIHkBnRLMhhFwG7RgRSGlxvMR8NLePAkH3F1L3AiC3a-089fCBe6g27c2BsyHAqd1U2-18bKaaPLyHQpOckYeJ88CaYKFdSW1JNh48dVW-1UWCQVsHP2lBX-12JNYKfchjBOZXTQfH2Bn2-1gXs6p7BCad2BTURf-1D-1tBO8-1kG8PRv6eO7Uejwkb0U23XUaaTF-0XBSy7bTLa1vN5UsU3zdSfBTE-0xl-178-0t0XgyxrhC-1BRrnQGOhotEV-0XWM0fF0jdcFrIgPRT0aGB0T2glnnPalcgAblzZyOhrDLHB1i7hvfpQ5AA3uZrsXr1LatEvGmDlRXcVY4p4Bd7YMACYWzBXlu7kconKeTizqXZU2Yvz2WtnQdEvzd0Sy3rhN8eHJREmF0jJCaOcEvT-0y-0A-0p78O1gj6pvB3scvhPsbnb2CNvB7ub-04DVJ-0Iuj-0O1wz09tyYTvZ6e3-14Fu22dshzyMfR2XD-0Z39wKtY-0rMf9tHcUrvpiv01cFMO0sQzNTKEiQ347HZUnElS34Tmi8zZyzH5Ts3wTyYMprMMWjpm9V40hpez2U72DZ5qMjJ5DgNbJg7JrWe4Q8kC92DL65W5fJ-1rd2vVn8B"><img alt="See an example" src="docs/assets/btn-example.svg" width="131"></a>
   <a href="https://github.com/doocide/doocide/releases/latest"><img alt="Download for offline" src="docs/assets/btn-download.svg" width="159"></a>
 </p>
 
@@ -45,7 +45,7 @@ Every tough choice has the same shape: a few options, a few things that matter, 
   </picture>
 </p>
 
-👉 **[Open the summer-trip example](https://doocide.github.io/#d=pVVNa9tAEP0rw1x62RjZiZ1WUEoolAaaHhpDoSGHjXbsXSLtursjOyb40t-1TX9VfUlba2LJdx4aCLtK-09-1TmY2eeUTlXGEWY9wU-0GqswR0WFCcZZFEi2wByts4QClWSJ-0TOaFlS527qqyKNANlwS5vhdkycI2tWlggXB1AFrEyA0wA9Rg0LhzYyjfI5XMJGVKZfA3sx6MNaeCFxzGgRMzJwi304DsJYMlWQm30OBpbRTzJGix8KTZFJXjDkOssHorJ-0dDbJxluXN08uy7AcKrGfqFFgg5vjHGGjlYmJwQWaqmVQ8LWRJN-1IJ834mcFZP9S3TLGDeXwlMxjG-1SzmqOPqzsooqN662LI2FQj4YiyuRQIHkBnRLMhhFwG7RgRSGlxvMR8NLePAkH3F1L3AiC3a-089fCBe6g27c2BsyHAqd1U2-18bKaaPLyHQpOckYeJ88CaYKFdSW1JNh48dVW-1UWCQVsHP2lBX-12JNYKfchjBOZXTQfH2Bn2-1gXs6p7BCad2BTURf-1D-1tBO8-1kG8PRv6eO7Uejwkb0U23XUaaTF-0XBSy7bTLa1vN5UsU3zdSfBTE-0xl-178-0t0XgyxrhC-1BRrnQGOhotEV-0XWM0fF0jdcFrIgPRT0aGB0T2glnnPalcgAblzZyOhrDLHB1i7hvfpQ5AA3uZrsXr1LatEvGmDlRXcVY4p4Bd7YMACYWzBXlu7kconKeTizqXZU2Yvz2WtnQdEvzd0Sy3rhN8eHJREmF0jJCaOcEvT-0y-0A-0p78O1gj6pvB3scvhPsbnb2CNvB7ub-04DVJ-0Iuj-0O1wz09tyYTvZ6e3-14Fu22dshzyMfR2XD-0Z39wKtY-0rMf9tHcUrvpiv01cFMO0sQzNTKEiQ347HZUnElS34Tmi8zZyzH5Ts3wTyYMprMMWjpm9V40hpez2U72DZ5qMjJ5DgNbJg7JrWe4Q8kC92DL65W5fJ-1rd2vVn8B)**, save it and change a score. Nothing to install, no account, and nothing you type leaves your device.
+👉 **[Open the summer-trip example](https://doocide.com/#d=pVVNa9tAEP0rw1x62RjZiZ1WUEoolAaaHhpDoSGHjXbsXSLtursjOyb40t-1TX9VfUlba2LJdx4aCLtK-09-1TmY2eeUTlXGEWY9wU-0GqswR0WFCcZZFEi2wByts4QClWSJ-0TOaFlS527qqyKNANlwS5vhdkycI2tWlggXB1AFrEyA0wA9Rg0LhzYyjfI5XMJGVKZfA3sx6MNaeCFxzGgRMzJwi304DsJYMlWQm30OBpbRTzJGix8KTZFJXjDkOssHorJ-0dDbJxluXN08uy7AcKrGfqFFgg5vjHGGjlYmJwQWaqmVQ8LWRJN-1IJ834mcFZP9S3TLGDeXwlMxjG-1SzmqOPqzsooqN662LI2FQj4YiyuRQIHkBnRLMhhFwG7RgRSGlxvMR8NLePAkH3F1L3AiC3a-089fCBe6g27c2BsyHAqd1U2-18bKaaPLyHQpOckYeJ88CaYKFdSW1JNh48dVW-1UWCQVsHP2lBX-12JNYKfchjBOZXTQfH2Bn2-1gXs6p7BCad2BTURf-1D-1tBO8-1kG8PRv6eO7Uejwkb0U23XUaaTF-0XBSy7bTLa1vN5UsU3zdSfBTE-0xl-178-0t0XgyxrhC-1BRrnQGOhotEV-0XWM0fF0jdcFrIgPRT0aGB0T2glnnPalcgAblzZyOhrDLHB1i7hvfpQ5AA3uZrsXr1LatEvGmDlRXcVY4p4Bd7YMACYWzBXlu7kconKeTizqXZU2Yvz2WtnQdEvzd0Sy3rhN8eHJREmF0jJCaOcEvT-0y-0A-0p78O1gj6pvB3scvhPsbnb2CNvB7ub-04DVJ-0Iuj-0O1wz09tyYTvZ6e3-14Fu22dshzyMfR2XD-0Z39wKtY-0rMf9tHcUrvpiv01cFMO0sQzNTKEiQ347HZUnElS34Tmi8zZyzH5Ts3wTyYMprMMWjpm9V40hpez2U72DZ5qMjJ5DgNbJg7JrWe4Q8kC92DL65W5fJ-1rd2vVn8B)**, save it and change a score. Nothing to install, no account, and nothing you type leaves your device.
 
 ## What makes it different
 
@@ -80,7 +80,7 @@ Every tough choice has the same shape: a few options, a few things that matter, 
 
 Click one to preview it, then tap **Use this template** to score it your way:
 
-[Choose a car to buy](https://doocide.github.io/#t=choose-a-car) · [Decide on a new job](https://doocide.github.io/#t=decide-on-a-job) · [Choose a college](https://doocide.github.io/#t=choose-a-college) · [Judge a pitch competition](https://doocide.github.io/#t=judge-a-pitch) · [Idea to implement](https://doocide.github.io/#t=idea-to-implement) (57 factors, for the brave) · [Compare design concepts, classic Pugh](https://doocide.github.io/#t=compare-design-concepts)
+[Choose a car to buy](https://doocide.com/#t=choose-a-car) · [Decide on a new job](https://doocide.com/#t=decide-on-a-job) · [Choose a college](https://doocide.com/#t=choose-a-college) · [Judge a pitch competition](https://doocide.com/#t=judge-a-pitch) · [Idea to implement](https://doocide.com/#t=idea-to-implement) (57 factors, for the brave) · [Compare design concepts, classic Pugh](https://doocide.com/#t=compare-design-concepts)
 
 ## Spread it
 
@@ -89,7 +89,7 @@ Doocide is free, and it stays free. If it helped you decide something, pass it o
 - ⭐ **Star this repo** so the next person stuck on a decision finds it.
 - 🔗 **Share a decision, not just an answer.** Polls tell you *what* people picked. Doocide shows *why*: the options, the weights and the facts behind every score.
 - 🎤 **Run a panel with it.** Pitch nights, grant reviews, board votes, team offsites: send everyone the same template, so everyone scores the same way.
-- ✉️ **[Tell a friend](mailto:?subject=Try%20Doocide&body=A%20free%20app%20for%20tough%20decisions.%20It%20runs%20on%20your%20device%2C%20no%20account%20needed%3A%20https%3A%2F%2Fdoocide.github.io)** who's stuck on something big.
+- ✉️ **[Tell a friend](mailto:?subject=Try%20Doocide&body=A%20free%20app%20for%20tough%20decisions.%20It%20runs%20on%20your%20device%2C%20no%20account%20needed%3A%20https%3A%2F%2Fdoocide.com)** who's stuck on something big.
 
 ## Grow it with me
 
