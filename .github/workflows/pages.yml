@@ -1,8 +1,8 @@
 name: Test and publish
 
 # Every push and pull request: typecheck, build, test.
-# Every published release: also copy the built app into doocide/doocide.github.io (served at
-# https://doocide.github.io) and attach the offline doocide.html to the release.
+# Every published release: also copy the built app into doocide/doocide.github.io (the app is
+# served at https://doocide.com) and attach the offline doocide.html to the release.
 # Setup: see the maintainers' checklist (kept outside this repo).
 
 on:
