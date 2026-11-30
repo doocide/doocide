@@ -1758,6 +1758,23 @@ body.dropping::after {
   margin-top: 2px;
 }
 
+/* Privacy and terms (InfoDialogs.tsx). */
+.legal h3 {
+  margin: 16px 0 6px;
+  font-size: 15px;
+}
+
+.legal ul {
+  margin: 0;
+  padding-inline-start: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.legal a {
+  overflow-wrap: anywhere;
+}
+
 .toast {
   position: fixed;
   inset-inline: 0;

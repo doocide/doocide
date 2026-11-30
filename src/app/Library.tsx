@@ -4,7 +4,7 @@ import type { Decision } from '../format/types';
 import { formatDate, setLang, t, useLang } from '../i18n';
 import { UI_LANGUAGES } from '../i18n/languages';
 import { backupStatus, type BackupStatus } from './backup';
-import { AboutDialog, SafetyDialog } from './InfoDialogs';
+import { AboutDialog, LegalDialog, SafetyDialog } from './InfoDialogs';
 import { install, useCanInstall } from './install';
 import { decisionTitle, optionName } from './labels';
 import { applyTheme, getTheme, setPrefLang, type Theme } from './prefs';
@@ -92,7 +92,7 @@ export function Library({
 }: Props) {
   const uiLang = useLang();
   const [query, setQuery] = useState('');
-  const [dialog, setDialog] = useState<null | 'safety' | 'about'>(null);
+  const [dialog, setDialog] = useState<null | 'safety' | 'about' | 'legal'>(null);
 
   const cards = useMemo(() => {
     const q = query.trim().toLocaleLowerCase();
@@ -237,6 +237,9 @@ export function Library({
           {t('about.title')}{' '}
           <span className="version-tag">v{__VERSION__}</span>
         </button>
+        <button className="link-button" onClick={() => setDialog('legal')}>
+          {t('legal.title')}
+        </button>
         {!__OFFLINE__ && (
           <a className="link-button" href="./doocide.html" download="doocide.html">
             <Icon name="download" size={16} />
@@ -248,7 +251,8 @@ export function Library({
         </a>
       </footer>
       {dialog === 'safety' && <SafetyDialog onClose={() => setDialog(null)} />}
-      {dialog === 'about' && <AboutDialog onClose={() => setDialog(null)} />}
+      {dialog === 'about' && <AboutDialog onClose={() => setDialog(null)} onLegal={() => setDialog('legal')} />}
+      {dialog === 'legal' && <LegalDialog onClose={() => setDialog(null)} />}
     </div>
   );
 }
